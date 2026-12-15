@@ -1,0 +1,89 @@
+{
+  "1": {
+    "program": "verify_rowland.py",
+    "rows": [
+      {
+        "heading": "\\raggedright Lemma~\\ref{c2:normalization} & \\raggedright $m,n\\in[300]$",
+        "expected_cases": 90000
+      },
+      {
+        "heading": "\\raggedright Theorem~\\ref{c2:main}, Corollary~\\ref{c2:remainder}: parity, inverse and CRT residue & \\raggedright Odd primes $p\\le101$; $n\\in[P(2p)]$",
+        "expected_cases": 16605672
+      },
+      {
+        "heading": "\\raggedright Theorem~\\ref{c2:main}, definition \\eqref{eq:c2-correction} exactly & \\raggedright $p\\in\\{3,5,7,11,13\\}$, $n\\in[1500]$",
+        "expected_cases": 7500
+      },
+      {
+        "heading": "\\raggedright Lemma~\\ref{c2:floor} & \\raggedright $m\\equiv2\\pmod4$, $m\\in[4096]\\setminus[5]$, $i\\in[2^{|m|_0+2}-1]_0$",
+        "expected_cases": 236192
+      },
+      {
+        "heading": "\\raggedright Corollary~\\ref{c2:squarefree} & \\raggedright squarefree $m\\in[200]\\setminus[1]$, $n\\in[20000]$",
+        "expected_cases": 2420000
+      },
+      {
+        "heading": "\\raggedright Corollary~\\ref{c2:prime-square} & \\raggedright $p\\le13$, $n\\in[p^5]$",
+        "expected_cases": 552551
+      },
+      {
+        "heading": "\\raggedright Proposition~\\ref{prop:additive-order} & \\raggedright $2\\le m\\le120$, $n\\le2000$; direct order for $n\\le800$",
+        "expected_cases": 333200
+      },
+      {
+        "heading": "\\raggedright Lemma~\\ref{lem:finite-borrow-cutoff}, Theorem~\\ref{thm:order-distribution} & \\raggedright $2\\le m\\le120$, all local residues and lifts $0,1,7$; order-level counts if $P(m)\\le300000$",
+        "expected_cases": 66334
+      }
+    ]
+  },
+  "2": {
+    "program": "verify_sec3.py",
+    "rows": [
+      {
+        "heading": "\\raggedright Lemma~\\ref{lem:zero-indicator-period} for $N=m$, $k=m-1$; Corollary~\\ref{cor:least-periods} & \\raggedright $2\\le m\\le60$; shifts $P(m),P(m)/q$ ($q\\mid P(m)$ prime) of residue, indicator and order",
+        "expected_cases": 27875823
+      },
+      {
+        "heading": "\\raggedright Proposition~\\ref{prop:local-conditioning} & \\raggedright $m\\in[500]\\setminus[1]$, all $p\\mid m$, $b\\in[a]$; the chain checked by residue counts when $p^{a+\\ell_p(m-1)-1}\\le2\\cdot10^5$",
+        "expected_cases": 2384
+      },
+      {
+        "heading": "\\raggedright Corollary~\\ref{cor:local-evaluations}(1), \\eqref{eq:one-digit-tail} & \\raggedright $p^a\\le3^7$, $k\\in[p-1]$ ($k=1$ if $p>50$), $b\\in[a]$; order masses of $p^a$",
+        "expected_cases": 2163
+      },
+      {
+        "heading": "\\raggedright Corollary~\\ref{cor:local-evaluations}(2)--(3) & \\raggedright $m\\in[500]\\setminus[1]$; one full period when $P(m)\\le3\\cdot10^5$",
+        "expected_cases": 1471
+      },
+      {
+        "heading": "\\raggedright Corollary~\\ref{cor:squarefree-orders} & \\raggedright squarefree $m\\in[500]\\setminus[1]$, every $e\\mid m$; $P(m)$",
+        "expected_cases": 2211
+      },
+      {
+        "heading": "\\raggedright Corollary~\\ref{cor:2p-orders} & \\raggedright Odd $p<200$, local periods; joint period for $p\\le61$",
+        "expected_cases": 355
+      },
+      {
+        "heading": "\\raggedright Lemmas~\\ref{lem:zero-borrow}, \\ref{lem:local-bound}; Theorem~\\ref{thm:density-bounds} & \\raggedright $2\\le m\\le5000$; $\\theta_1^{(1)}(k)$ for $p\\le47$, $1\\le k\\le5000$, $p\\nmid k$",
+        "expected_cases": 106910
+      },
+      {
+        "heading": "\\raggedright Coprime inclusion; fixed-row bound of Robbins~\\cite{Robbins1982} & \\raggedright Coprime $m\\le60$, $n\\le3000$; all $1\\le k<n$ for $2\\le n\\le600$",
+        "expected_cases": 110410
+      }
+    ]
+  },
+  "3": {
+    "program": "verify_local.py",
+    "rows": [
+      {
+        "heading": "\\raggedright Lemma~\\ref{mean:domination} & \\raggedright $m\\in[3000]\\setminus[1]$, every $p\\mid m$",
+        "expected_cases": 6846
+      },
+      {
+        "heading": "\\raggedright Proposition~\\ref{mean:prefix}: digit order and prefix bounds & \\raggedright $2\\le m\\le300$, $p\\mid m$, $p\\le7$, $y\\le3p^{d_*}$; one-digit covariance for $p=2,3,5$",
+        "expected_cases": 2747744
+      }
+    ]
+  }
+}

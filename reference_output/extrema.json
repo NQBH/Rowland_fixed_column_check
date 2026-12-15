@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "column_prime_pairs": 96,
+  "prefixes": 12058,
+  "columns": 59,
+  "sparse_equalities": 4,
+  "local_upper_equalities": 84,
+  "cap_equalities": 60,
+  "product_lower_equalities": 47,
+  "product_upper_equalities": 40,
+  "python": "3.13.18",
+  "script_sha256": "1203383c4c87b82002f2fa61ad3d5d98b1b864a869db2e3d8d31a1e3e040ad7a"
+}

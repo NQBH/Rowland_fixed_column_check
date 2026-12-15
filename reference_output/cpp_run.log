@@ -1,0 +1,32 @@
+# verify_rowland
+SM1.1: 90,000 cases, 0 failures
+guard SM1 distinct literal floor classes: 0 failures
+guard SM1 equal residue arrays on two periods through p = 37: 0 failures
+SM1.2: 16,605,672 cases, 0 failures
+SM1.3: 7,500 cases, 0 failures
+SM1.4: 236,192 cases, 0 failures
+SM1.5: 2,420,000 cases, 0 failures
+SM1.6: 552,551 cases, 0 failures
+SM1.7: 333,200 cases, 0 failures
+guard SM1 local distribution versus explicit subtraction and normalization: 0 failures in 211 cases
+SM1.8: 66,334 cases, 0 failures
+SM1 (C++): all rows passed, 0.281 s
+# verify_sec3
+guard SM2 individual order levels: 0 failures in 260 cases
+SM2.1: 27,875,823 cases, 0 failures
+SM2.2: 2,384 cases, 0 failures
+SM2.3: 2,163 cases, 0 failures
+SM2.4: 1,471 cases, 0 failures
+SM2.5: 2,211 cases, 0 failures
+SM2.6: 355 cases, 0 failures
+SM2.7: 106,910 cases, 0 failures
+SM2.8: 110,410 cases, 0 failures
+SM2 (C++): all rows passed, 0.334 s
+# verify_local
+SM3.1: 6,846 cases, 0 failures
+SM3.2: 2,747,744 cases, 0 failures
+SM3 (C++): all rows passed, 0.025 s
+# verify_extrema
+Equality totals 84 60 47 40 4
+Local extrema: 12058 prefixes in 96 column-prime pairs. Product bounds: 59 columns.
+extrema (C++): passed, 0.001 s

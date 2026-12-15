@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article it accompanies."
+title: "Supplementary code for: Rowland's second conjecture and the arithmetic of fixed columns in Pascal's triangle"
+type: software
+license: MIT
+authors:
+  - family-names: Hong
+    given-names: Nguyen Quan Ba
+    affiliation: "School of Technology (SoT), University of Management and Technology, Ho Chi Minh City (UMT HCMC), Vietnam; Laboratory of Applied Mathematics and Intelligent Computing (LAMIC), School of Technology, UMT HCMC"
+keywords:
+  - binomial coefficients
+  - digital expansions
+  - additive orders
+  - least periods
+  - divisibility

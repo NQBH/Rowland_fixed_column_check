@@ -1,0 +1,8 @@
+Python 3.13.18; x86_64, 4 logical CPUs
+program           Python s  C++ 1 thr s  C++ 4 thr s  speedup 1  speedup 4
+verify_rowland      47.877        0.892        0.278         54        172
+verify_sec3         25.854        0.712        0.337         36         77
+verify_local         8.070        0.086        0.027         94        299
+verify_extrema       0.043        0.003        0.002         17         19
+total               81.844        1.693        0.644         48        127
+results: identical

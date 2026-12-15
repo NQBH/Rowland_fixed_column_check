@@ -1,0 +1,24 @@
+SM1.1: 90,000 cases, 0 failures
+SM1.2: 16,605,672 cases, 0 failures
+SM1.3: 7,500 cases, 0 failures
+SM1.4: 236,192 cases, 0 failures
+SM1.5: 2,420,000 cases, 0 failures
+SM1.6: 552,551 cases, 0 failures
+SM1.7: 333,200 cases, 0 failures
+SM1.8: 66,334 cases, 0 failures
+verify_rowland.py: exit 0, 49.368 s
+SM2.1: 27,875,823 cases, 0 failures
+SM2.2: 2,384 cases, 0 failures
+SM2.3: 2,163 cases, 0 failures
+SM2.4: 1,471 cases, 0 failures
+SM2.5: 2,211 cases, 0 failures
+SM2.6: 355 cases, 0 failures
+SM2.7: 106,910 cases, 0 failures
+SM2.8: 110,410 cases, 0 failures
+verify_sec3.py: exit 0, 26.449 s
+SM3.1: 6,846 cases, 0 failures
+SM3.2: 2,747,744 cases, 0 failures
+verify_local.py: exit 0, 7.950 s
+Equality totals 84 60 47 40 4
+Local extrema: 12058 prefixes in 96 column-prime pairs. Product bounds: 59 columns.
+verify_extrema.py: exit 0, 0.055 s

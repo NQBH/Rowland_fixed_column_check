@@ -1,0 +1,21 @@
+Rowland's second conjecture and the arithmetic of fixed columns in Pascal's triangle
+
+README.txt             Installation, commands and interpretation
+CONTENTS.txt           Inventory
+LICENSE                MIT License
+CITATION.cff           Citation data for this repository
+.gitignore             Excludes virtual environments, caches and run outputs
+requirements.txt       Pinned NumPy dependency
+run_checks.py          Sequential driver for all checks
+table_rows.json        Table labels and case counts
+expected_sha256.json   Reference TeX fingerprints
+reporting.py           Row guards, TeX output and JSON logs
+verify_rowland.py      Table SM1. Rowland classes, residues, orders and local borrows
+verify_sec3.py         Table SM2. Local densities and least periods
+verify_local.py        Table SM3. Local bounds and initial segments
+verify_extrema.py      Additional exact checks of local bounds and extrema
+cpp/common.hpp         C++26 helpers: factorization, Pascal columns, exact borrow laws (GMP)
+cpp/verify_*.cpp       C++26 ports of the four Python programs, same domains and counts
+cpp/Makefile           Build and run the C++ programs
+cpp/benchmark.py       Runs both versions, compares results and TeX digests, times them
+reference_output/      Logs, TeX tables, extrema.json and benchmark.txt from complete runs
