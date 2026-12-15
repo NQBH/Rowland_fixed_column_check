@@ -4,6 +4,8 @@ title: "Supplementary code for: Rowland's second conjecture and the arithmetic o
 type: software
 license: MIT
 repository-code: "https://github.com/NQBH/Rowland_fixed_column_check"
+doi: "10.5281/zenodo.25221267"
+version: "v1.0.0"
 authors:
   - family-names: Hong
     given-names: Nguyen Quan Ba
