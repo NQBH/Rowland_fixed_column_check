@@ -1,0 +1,21 @@
+# Virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Run outputs (use a fresh directory per run)
+results/
+results*/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+
+# C++ build products and benchmark output
+cpp/verify_rowland
+cpp/verify_sec3
+cpp/verify_local
+cpp/verify_extrema
+*.exe
+benchmark/

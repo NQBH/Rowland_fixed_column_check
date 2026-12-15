@@ -2,9 +2,13 @@ Supplementary code for
 "Rowland's second conjecture and the arithmetic of fixed columns
  in Pascal's triangle"
 by Nguyen Quan Ba Hong
-University of Management and Technology, Ho Chi Minh City
+Laboratory of Applied Mathematics and Intelligent Computing (LAMIC)
+School of Technology (SoT)
+University of Management and Technology, Ho Chi Minh City (UMT HCMC)
 No. 2, 60CL Street, Quarter 19, Cat Lai Ward, Thu Duc City,
 Ho Chi Minh City 700000, Vietnam
+
+Repository: https://github.com/NQBH/Rowland_fixed_column_check
 
 ======================================================================
 1. What this repository contains
@@ -12,7 +16,9 @@ Ho Chi Minh City 700000, Vietnam
 
 These programs reproduce every finite comparison reported in the
 supplementary material of the article (Tables SM1, SM2 and SM3, and the
-prefix-extremum check described in Section SM3). Each table row counts
+prefix-extremum check described in Section SM3), and the programs named
+in the paragraph "The range of delta" of the supplement (folder
+extra_checks/, Section 8). Each table row counts
 the comparisons made on a stated finite domain. A row passes only if
 every comparison agrees and the number of cases equals the number in
 table_rows.json.
@@ -36,6 +42,9 @@ table_rows.json.
   cpp/                   C++26 ports of the four programs, a Makefile
                          and a benchmark script (see Section 7)
   reference_output/      Output of complete runs (see Sections 5, 7)
+  extra_checks/          Range of delta, threshold cutoff and prefix
+                         equality checks, with reference output
+                         (see Section 8)
 
 A case may group several predicates. Auxiliary checks are counted
 separately from the table rows.
@@ -212,7 +221,49 @@ Intel Xeon 2.30 GHz, wall-clock seconds):
   results: identical
 
 ======================================================================
-8. Citation and license
+8. Further checks (folder extra_checks/)
+======================================================================
+
+These programs support the paragraph "The range of delta" in the
+supplement. They use only the Python standard library. Run them from
+inside extra_checks/, because they import delta_scan.py and
+sharp_checks_lib.py from that folder:
+
+  cd extra_checks
+  python3 delta_scan2.py 1000000 > delta_scan2_1e6.txt
+  python3 sharp_checks.py        > sharp_checks.txt
+  python3 sharp_checks2.py 1000000 > sharp_checks2_1e6.txt
+  python3 open1_families.py      > open1_families.txt
+
+  delta_scan.py        Library: exact or floating-point local failure
+                       densities alpha_p(m) by the borrow chain, and
+                       delta(m) = prod_p (1 - alpha_p(m))
+  delta_scan2.py       Floating-point scan of delta(m), 3 <= m <= N
+  sharp_checks_lib.py  Library: borrow counts and base-p lengths
+  sharp_checks.py      Least period p^(b+l-1) of the threshold-b
+                       indicator (507 cases), the floor identity for
+                       m = 2 mod 4, the three-term prefix bound, and
+                       further exact comparisons; exact arithmetic
+  sharp_checks2.py     Equality set of the three-term prefix bound
+                       (131,958 prefixes) and the exact values of the
+                       eight smallest delta(m), 3 <= m <= N
+  open1_families.py    delta(m) on about 1.7 million indices of special
+                       shapes (primorials, Giuga numbers, products of
+                       few primes, seeded random smooth numbers)
+
+Expected results (reference_output/ in that folder): the least value is
+delta = 7/12, at m = 6 and m = 12 only; the next value is 65/108 at
+m = 36; sharp_checks.py ends with "TOTAL FAILURES 0"; sharp_checks2.py
+reports 0 mismatches. On the machine of Section 7 the four runs took
+37 s, 42 s, 37 s and 6 s with Python 3.13.18. A rerun on 15 December
+2026 reproduced all four reference files byte for byte.
+
+These checks are finite. They support the conjectured value
+inf delta(m) = 7/12 stated as a remark in the article; they do not
+prove it.
+
+======================================================================
+9. Citation and license
 ======================================================================
 
 If you use this code, please cite the article. CITATION.cff gives the

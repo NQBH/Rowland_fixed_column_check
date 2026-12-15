@@ -19,3 +19,5 @@ cpp/verify_*.cpp       C++26 ports of the four Python programs, same domains and
 cpp/Makefile           Build and run the C++ programs
 cpp/benchmark.py       Runs both versions, compares results and TeX digests, times them
 reference_output/      Logs, TeX tables, extrema.json and benchmark.txt from complete runs
+extra_checks/          Range of delta, threshold cutoff and prefix equality checks (README Section 8)
+extra_checks/reference_output/  Output of complete runs of those programs

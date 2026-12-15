@@ -1,0 +1,10 @@
+F: equality in three-term bound iff r_y<m or r_y=P-1: 131958 prefixes, 21804 equalities, 0 mismatches
+G: 3<=m<=1000000, eight smallest delta (float), exact value:
+   m=6 delta=7/12=0.583333
+   m=12 delta=7/12=0.583333
+   m=36 delta=65/108=0.601852
+   m=30 delta=49/80=0.612500
+   m=130 delta=2079/3380=0.615089
+   m=18 delta=67/108=0.620370
+   m=84 delta=975/1568=0.621811
+   m=4 delta=5/8=0.625000

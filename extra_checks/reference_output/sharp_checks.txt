@@ -1,0 +1,21 @@
+A: threshold-b indicator least period = p^(b+l-1): 507 cases
+B: floor identity for m=2 mod 4, 2<=m<=4096 incl. m=2: 236200 cases
+   m=2 sample (S,D+4floor): [(0, 0), (2, 2), (4, 4), (6, 6), (8, 8), (10, 10)]
+C: deficit <= min{r a,(m-1)a,(P-r)(1-a)}: 131958 prefixes; new bound strictly smaller at 108594 ; tight counts {'r': 21301, 'm': 0, 'P': 234}
+D: sup_{k>1} alpha_p(p^a k)/Phi_p(k-1) vs alpha_p(p^a)
+   p=2 a=1 alpha(p^a)=0.500000 sup_{1<k<3000}=0.333333 at k=3
+   p=2 a=2 alpha(p^a)=0.375000 sup_{1<k<3000}=0.333333 at k=3
+   p=2 a=3 alpha(p^a)=0.343750 sup_{1<k<3000}=0.312500 at k=5
+   p=3 a=1 alpha(p^a)=0.333333 sup_{1<k<1500}=0.285714 at k=2
+   p=3 a=2 alpha(p^a)=0.259259 sup_{1<k<1500}=0.253968 at k=4
+   p=3 a=3 alpha(p^a)=0.251029 sup_{1<k<1500}=0.243386 at k=10
+   p=5 a=1 alpha(p^a)=0.200000 sup_{1<k<1500}=0.190476 at k=2
+   p=5 a=2 alpha(p^a)=0.168000 sup_{1<k<1500}=0.167619 at k=6
+   p=5 a=3 alpha(p^a)=0.166720 sup_{1<k<1500}=0.165486 at k=26
+E: union-over-primes deficit y*alpha(m)-#failures in [y], one joint period
+   m=6 P=72 alpha=5/12 min deficit -1/3 (-0.3333) at y=64; max 29/12 (2.4167) at y=13; (m-1)alpha=2.0833
+   m=10 P=400 alpha=37/100 min deficit -16/25 (-0.6400) at y=128; max 397/100 (3.9700) at y=281; (m-1)alpha=3.3300
+   m=12 P=864 alpha=5/12 min deficit -1/4 (-0.2500) at y=513; max 29/6 (4.8333) at y=362; (m-1)alpha=4.5833
+   m=15 P=675 alpha=169/675 min deficit -13/25 (-0.5200) at y=621; max 2717/675 (4.0252) at y=68; (m-1)alpha=3.5052
+   m=30 P=324000 alpha=31/80 min deficit -29/8 (-3.6250) at y=212130; max 1189/80 (14.8625) at y=111899; (m-1)alpha=11.2375
+TOTAL FAILURES 0
